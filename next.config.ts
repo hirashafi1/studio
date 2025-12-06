@@ -30,6 +30,12 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  devIndicators: {
+    buildActivity: false
+  },
+  experimental: {
+    allowedDevOrigins: ["*.cluster-mwsteha33jfdowtvzffztbjcj6.cloudworkstations.dev"]
+  }
 };
 
 export default nextConfig;
