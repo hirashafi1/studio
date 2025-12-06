@@ -35,8 +35,8 @@ export default function ContactPage() {
               <Linkedin className="h-5 w-5 mt-1 text-primary" />
               <div>
                 <h3 className="font-semibold text-foreground">LinkedIn</h3>
-                <a href="https://linkedin.com/in/hira-shafi01" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                  linkedin.com/in/hira-shafi01
+                <a href="https://www.linkedin.com/in/hira-shafi-hs01/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  linkedin.com/in/hira-shafi-hs01
                 </a>
               </div>
             </div>
