@@ -5,22 +5,22 @@ const services = [
   {
     icon: Briefcase,
     title: "Technical Consultant",
-    description: "Full-cycle software development services using Python, HTML/CSS, and SQL. From initial concept and design to deployment and maintenance, I build scalable and robust applications tailored to your business rules."
+    description: "Leveraging expertise in the full software development lifecycle to provide end-to-end technical guidance, from architecture and design to deployment and maintenance of scalable software solutions."
   },
   {
     icon: Presentation,
     title: "Training and L&D",
-    description: "As a certified L&D Specialist and Coach, I offer customized training on topics like Software Project Management, Machine Learning, and Programming Fundamentals to enhance your team's technical skills."
+    description: "Designing and delivering targeted corporate training programs and Learning & Development initiatives focused on enhancing technical competencies and fostering a culture of continuous learning."
   },
   {
     icon: GraduationCap,
     title: "Teaching",
-    description: "With experience in Jira, Bitbucket, and ClickUp, I provide project management expertise to guide your software projects, ensuring they are delivered on time and align with your strategic business goals."
+    description: "Delivering engaging academic instruction on a range of computer science topics, including Software Engineering, Machine Learning, and AI, to prepare the next generation of tech professionals."
   },
   {
     icon: Zap,
     title: "Performance Coaching",
-    description: "Certified in UI/UX for Responsive Design, I create intuitive and visually appealing user interfaces using tools like Figma, ensuring a seamless user experience across all devices."
+    description: "Offering personalized coaching and mentorship to tech professionals, focusing on skill development, career growth, and navigating the challenges of the software engineering industry."
   }
 ];
 
