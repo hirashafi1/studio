@@ -1,5 +1,6 @@
 import { Linkedin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { WhatsappIcon } from './whatsapp-icon';
 
 export function Footer() {
   return (
@@ -9,6 +10,11 @@ export function Footer() {
           © {new Date().getFullYear()} My Portfolio. All rights reserved.
         </p>
         <div className="flex items-center gap-2">
+          <Button variant="ghost" size="icon" asChild>
+            <a href="https://wa.me/923301039000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <WhatsappIcon className="h-5 w-5" />
+            </a>
+          </Button>
           <Button variant="ghost" size="icon" asChild>
             <a href="https://linkedin.com/in/hira-shafi01" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin className="h-5 w-5" />
