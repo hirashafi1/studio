@@ -1,26 +1,26 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { BrainCircuit, Code, Lightbulb, BookOpen } from "lucide-react";
+import { BrainCircuit, Code, Lightbulb, BookOpen, GanttChart, Brush } from "lucide-react";
 
 const services = [
   {
     icon: Code,
-    title: "Software Engineering Consultation",
-    description: "Leverage my industry experience to solve complex software challenges. I provide expert guidance on best practices, code quality, and system performance to help your team build robust and scalable applications."
+    title: "Custom Software Development",
+    description: "Full-cycle software development services using Python, HTML/CSS, and SQL. From initial concept and design to deployment and maintenance, I build scalable and robust applications tailored to your business rules."
   },
   {
     icon: BookOpen,
-    title: "Course Instruction & Training",
-    description: "Customized training sessions and courses for teams and individuals. Covering topics from fundamental programming to advanced software architecture, delivered with an academic-professional approach."
+    title: "Corporate Training & L&D",
+    description: "As a certified L&D Specialist and Coach, I offer customized training on topics like Software Project Management, Machine Learning, and Programming Fundamentals to enhance your team's technical skills."
   },
   {
-    icon: Lightbulb,
-    title: "Software Project Guidance",
-    description: "Get expert mentorship for your software projects. I offer guidance on project planning, architecture design, and execution strategies to ensure your project's success from concept to completion."
+    icon: GanttChart,
+    title: "Technical Project Management",
+    description: "With experience in Jira, Bitbucket, and ClickUp, I provide project management expertise to guide your software projects, ensuring they are delivered on time and align with your strategic business goals."
   },
   {
-    icon: BrainCircuit,
-    title: "AI & Architecture Consultation",
-    description: "Navigate the complexities of AI integration and modern software architecture. I provide strategic advice on implementing AI solutions and designing resilient, future-proof systems."
+    icon: Brush,
+    title: "UI/UX & Responsive Design",
+    description: "Certified in UI/UX for Responsive Design, I create intuitive and visually appealing user interfaces using tools like Figma, ensuring a seamless user experience across all devices."
   }
 ];
 
@@ -28,9 +28,9 @@ export default function ServicesPage() {
   return (
     <div className="container py-12 md:py-20">
       <div className="text-center max-w-2xl mx-auto mb-12">
-        <h1 className="font-headline text-4xl font-bold tracking-tight md:text-5xl">Our Services</h1>
+        <h1 className="font-headline text-4xl font-bold tracking-tight md:text-5xl">My Services</h1>
         <p className="mt-4 text-lg text-muted-foreground">
-          Expert guidance at the intersection of software engineering and academia.
+          Offering professional services that merge industry expertise with academic rigor.
         </p>
       </div>
 
