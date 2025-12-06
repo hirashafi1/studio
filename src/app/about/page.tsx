@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
@@ -23,23 +22,19 @@ const professionalValues = [
 ];
 
 export default function AboutPage() {
-  const aboutImage = PlaceHolderImages.find(img => img.id === 'about-portrait');
-
   return (
     <div className="container py-12 md:py-20">
       <div className="grid md:grid-cols-3 gap-8 md:gap-12">
         <div className="md:col-span-1 flex flex-col items-center text-center md:text-left md:items-start space-y-4">
-          {aboutImage && (
-            <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-card">
-              <Image
-                src={aboutImage.imageUrl}
-                alt={aboutImage.description}
-                fill
-                className="object-cover"
-                data-ai-hint={aboutImage.imageHint}
-              />
-            </div>
-          )}
+          <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-card">
+            <Image
+              src="/about.png"
+              alt="Hira Shafi"
+              fill
+              className="object-cover"
+              data-ai-hint="professional portrait"
+            />
+          </div>
           <div className="pt-4">
             <h1 className="font-headline text-3xl font-bold">Hira Shafi</h1>
             <p className="text-lg text-muted-foreground">Software Engineer & Trainer</p>

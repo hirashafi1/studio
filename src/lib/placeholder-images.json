@@ -5,12 +5,6 @@
       "description": "Abstract blue geometric background for the hero section",
       "imageUrl": "https://images.unsplash.com/photo-1597773150796-e5c14ebecbf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGJsdWV8ZW58MHx8fHwxNzY0OTYxMzEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract blue"
-    },
-    {
-      "id": "about-portrait",
-      "description": "Professional portrait of a software engineering educator",
-      "imageUrl": "/p/7f6d701e-7f61-499c-b179-8d13e313540c.png",
-      "imageHint": "professional portrait"
     }
   ]
 }
