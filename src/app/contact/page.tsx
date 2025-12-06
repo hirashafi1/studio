@@ -19,8 +19,8 @@ export default function ContactPage() {
               <Mail className="h-5 w-5 mt-1 text-primary" />
               <div>
                 <h3 className="font-semibold text-foreground">Email</h3>
-                <a href="mailto:contact@edutech.dev" className="hover:text-primary transition-colors">
-                  contact@edutech.dev
+                <a href="mailto:hirashafi@gmail.com" className="hover:text-primary transition-colors">
+                  hirashafi@gmail.com
                 </a>
               </div>
             </div>
@@ -28,15 +28,15 @@ export default function ContactPage() {
               <Phone className="h-5 w-5 mt-1 text-primary" />
               <div>
                 <h3 className="font-semibold text-foreground">Phone</h3>
-                <span>+1 (123) 456-7890</span>
+                <span>+923301039000</span>
               </div>
             </div>
             <div className="flex items-start gap-4">
               <Linkedin className="h-5 w-5 mt-1 text-primary" />
               <div>
                 <h3 className="font-semibold text-foreground">LinkedIn</h3>
-                <a href="#" className="hover:text-primary transition-colors">
-                  linkedin.com/in/hira-shafi
+                <a href="https://linkedin.com/in/hira-shafi01" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  linkedin.com/in/hira-shafi01
                 </a>
               </div>
             </div>

@@ -10,7 +10,7 @@ export function Footer() {
         </p>
         <div className="flex items-center gap-2">
           <Button variant="ghost" size="icon" asChild>
-            <a href="#" aria-label="LinkedIn">
+            <a href="https://linkedin.com/in/hira-shafi01" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin className="h-5 w-5" />
             </a>
           </Button>
