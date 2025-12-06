@@ -1,25 +1,25 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { BrainCircuit, Code, Lightbulb, BookOpen, GanttChart, Brush } from "lucide-react";
+import { Briefcase, Presentation, GraduationCap, Zap } from "lucide-react";
 
 const services = [
   {
-    icon: Code,
-    title: "Custom Software Development",
+    icon: Briefcase,
+    title: "Technical Consultant",
     description: "Full-cycle software development services using Python, HTML/CSS, and SQL. From initial concept and design to deployment and maintenance, I build scalable and robust applications tailored to your business rules."
   },
   {
-    icon: BookOpen,
-    title: "Corporate Training & L&D",
+    icon: Presentation,
+    title: "Training and L&D",
     description: "As a certified L&D Specialist and Coach, I offer customized training on topics like Software Project Management, Machine Learning, and Programming Fundamentals to enhance your team's technical skills."
   },
   {
-    icon: GanttChart,
-    title: "Technical Project Management",
+    icon: GraduationCap,
+    title: "Teaching",
     description: "With experience in Jira, Bitbucket, and ClickUp, I provide project management expertise to guide your software projects, ensuring they are delivered on time and align with your strategic business goals."
   },
   {
-    icon: Brush,
-    title: "UI/UX & Responsive Design",
+    icon: Zap,
+    title: "Performance Coaching",
     description: "Certified in UI/UX for Responsive Design, I create intuitive and visually appealing user interfaces using tools like Figma, ensuring a seamless user experience across all devices."
   }
 ];
