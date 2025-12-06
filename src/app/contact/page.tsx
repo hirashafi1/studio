@@ -36,7 +36,7 @@ export default function ContactPage() {
               <div>
                 <h3 className="font-semibold text-foreground">LinkedIn</h3>
                 <a href="#" className="hover:text-primary transition-colors">
-                  linkedin.com/in/evelyn-reed
+                  linkedin.com/in/hira-shafi
                 </a>
               </div>
             </div>

@@ -23,14 +23,14 @@ export default function Home() {
       <div className="relative z-20 flex flex-col items-center space-y-6 animate-fade-in-up">
         <div className="space-y-2">
           <h1 className="font-headline text-5xl md:text-7xl font-bold tracking-tighter">
-            Dr. Evelyn Reed
+            Hira Shafi
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90">
-            Software Engineer & Educator
+            Software Engineer & Trainer
           </p>
         </div>
         <p className="max-w-2xl text-lg text-primary-foreground/80">
-          Bridging the gap between industry and academia in software engineering.
+          Bridging the gap between industry and academia in tech industry.
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <Button asChild size="lg" variant="secondary" className="bg-primary-foreground text-primary hover:bg-primary-foreground/90">

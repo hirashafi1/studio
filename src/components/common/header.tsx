@@ -41,7 +41,7 @@ export function Header() {
       <div className="container flex h-20 items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <BookOpenText className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline text-lg">EduTech Portfolio</span>
+          <span className="font-bold font-headline text-lg">My Portfolio</span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -65,7 +65,7 @@ export function Header() {
                 <div className="flex items-center justify-between border-b pb-4">
                     <Link href="/" className="flex items-center gap-2" onClick={() => setIsMobileMenuOpen(false)}>
                         <BookOpenText className="h-6 w-6 text-primary" />
-                        <span className="font-bold font-headline text-lg">EduTech Portfolio</span>
+                        <span className="font-bold font-headline text-lg">My Portfolio</span>
                     </Link>
                     <Button variant="ghost" size="icon" onClick={() => setIsMobileMenuOpen(false)}>
                         <X />

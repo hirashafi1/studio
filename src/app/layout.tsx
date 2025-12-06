@@ -6,7 +6,7 @@ import { Footer } from '@/components/common/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'EduTech Portfolio',
+  title: 'My Portfolio',
   description: 'A modern, professional portfolio for a software engineering educator.',
 };
 

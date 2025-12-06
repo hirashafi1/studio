@@ -41,8 +41,8 @@ export default function AboutPage() {
             </div>
           )}
           <div className="pt-4">
-            <h1 className="font-headline text-3xl font-bold">Dr. Evelyn Reed</h1>
-            <p className="text-lg text-muted-foreground">Software Engineer & Educator</p>
+            <h1 className="font-headline text-3xl font-bold">Hira Shafi</h1>
+            <p className="text-lg text-muted-foreground">Software Engineer & Trainer</p>
           </div>
         </div>
 
