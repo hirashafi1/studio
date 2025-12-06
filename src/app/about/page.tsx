@@ -5,21 +5,21 @@ import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 
 const skills = [
-  'JavaScript', 'TypeScript', 'Python', 'React', 'Next.js', 'Node.js',
-  'Software Architecture', 'AI/ML', 'Cloud Computing', 'Project Management',
-  'CI/CD', 'SQL & NoSQL Databases'
+  'Python', 'HTML/CSS', 'Bootstrap', 'UI/UX (Figma)', 'SQL', 'Jira',
+  'Git', 'VS Code', 'Project Management', 'Machine Learning', 'L&D', 
+  'Public Speaking'
 ];
 
 const courses = [
-  'Software Project Management', 'Software Design & Architecture', 
-  'Artificial Intelligence', 'Software Engineering'
+  'Software Project Management', 'Machine Learning', 'Software Construction', 
+  'Software Design & Architecture', 'Artificial Intelligence'
 ];
 
 const professionalValues = [
-  { title: "Mentorship", description: "Passionate about guiding the next generation of software engineers." },
-  { title: "Lifelong Learning", description: "Committed to continuous learning and staying current with industry trends." },
-  { title: "Bridging Theory & Practice", description: "Connecting academic concepts with real-world industry applications." },
-  { title: "Quality & Craftsmanship", description: "Advocating for high-quality, well-designed, and maintainable software." },
+  { title: "Training & Development", description: "Dedicated to building expertise and fostering growth in others." },
+  { title: "Innovation Leadership", description: "Combining academic insights with hands-on software engineering." },
+  { title: "Project Management", description: "Ensuring projects are delivered efficiently and effectively." },
+  { title: "Coaching & Mentorship", description: "Passionate about guiding the next generation of tech professionals." },
 ];
 
 export default function AboutPage() {
@@ -52,8 +52,7 @@ export default function AboutPage() {
               <CardTitle className="font-headline text-2xl">Professional Summary</CardTitle>
             </CardHeader>
             <CardContent className="text-muted-foreground space-y-4 text-base">
-              <p>With over 7+ years of experience in the software engineering industry and a Master's degree in Computer Science, I possess a unique blend of practical, hands-on expertise and deep academic knowledge. My career is driven by a passion for building high-quality software and a dedication to educating the next generation of engineers.</p>
-              <p>As both a Software Engineering Professional and a University Lecturer, I thrive at the intersection of theory and practice, translating complex concepts into real-world applications and bringing industry-relevant insights into the classroom.</p>
+              <p>A Software Engineering professional with a multidisciplinary background spanning software engineering, academic instruction, and innovation leadership. I bring hands-on expertise in the full Software Development Life Cycle (SDLC), digital tools, and emerging technologies, combined with a growing specialization in coaching, and Learning & Development (L&D).</p>
             </CardContent>
           </Card>
 
@@ -74,7 +73,7 @@ export default function AboutPage() {
               <CardContent className="space-y-4">
                 <div>
                   <h3 className="font-semibold mb-2">University Lecturer</h3>
-                  <p className="text-sm text-muted-foreground">Courses Taught:</p>
+                  <p className="text-sm text-muted-foreground">Key Courses Taught:</p>
                   <ul className="list-disc list-inside text-sm text-muted-foreground mt-1">
                     {courses.map(course => <li key={course}>{course}</li>)}
                   </ul>
@@ -82,7 +81,7 @@ export default function AboutPage() {
                 <Separator />
                 <div>
                   <h3 className="font-semibold mb-2">Software Engineering Professional</h3>
-                  <p className="text-sm text-muted-foreground">7+ years of experience in developing and deploying scalable software solutions across various domains.</p>
+                  <p className="text-sm text-muted-foreground">Experienced in developing and deploying scalable software solutions, leading technical projects, and maintaining application lifecycles.</p>
                 </div>
               </CardContent>
             </Card>
@@ -94,7 +93,8 @@ export default function AboutPage() {
               <CardContent className="space-y-4">
                 <div>
                   <h3 className="font-semibold mb-2">Academic Qualifications</h3>
-                  <p className="text-sm text-muted-foreground">Master’s in Computer Science</p>
+                  <p className="text-sm text-muted-foreground">Master’s in Computer Science - Hamdard University</p>
+                  <p className="text-sm text-muted-foreground">Bachelor's in Computer Science - Jinnah University for Women</p>
                 </div>
                 <Separator />
                  <div>
